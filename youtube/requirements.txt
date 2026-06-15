@@ -1,0 +1,15 @@
+# Animation engine for the MLOps Career Roadmap YouTube series.
+# Manim Community Edition — the open-source successor to 3Blue1Brown's tool.
+#
+# System prerequisites (install these first, they are NOT pip packages):
+#   - ffmpeg
+#   - Cairo + Pango dev libraries
+#     Debian/Ubuntu : sudo apt install libcairo2-dev libpango1.0-dev ffmpeg pkg-config
+#     macOS (brew)  : brew install cairo pango ffmpeg pkg-config
+#   - (optional) a LaTeX distribution ONLY if you add Tex/MathTex scenes.
+#     These scenes deliberately use Text() so LaTeX is NOT required.
+#
+# Then:  pip install -r requirements.txt
+#
+# Pinned to the version this series was authored and rendered against.
+manim==0.20.1
